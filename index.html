@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Malla Curricular Farmacia UNLP</title>
+  <style>
+    body {
+      font-family: "Poppins", "Segoe UI", sans-serif;
+      background: #fff6f9;
+      color: #4a2c3a;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #8a4f6a;
+      margin-bottom: 30px;
+    }
+
+    .year {
+      margin-bottom: 40px;
+    }
+
+    .year h2 {
+      background: #f2c6d6;
+      padding: 10px;
+      border-radius: 12px;
+      color: #5a2d40;
+    }
+
+    .cuatri {
+      margin-top: 15px;
+    }
+
+    .cuatri h3 {
+      color: #7a3f58;
+      margin-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    th, td {
+      padding: 8px;
+      border-bottom: 1px solid #f1d9e3;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    th {
+      background: #f7dce6;
+      color: #5a2d40;
+      font-weight: 600;
+    }
+
+    td.materia {
+      text-align: left;
+      font-weight: 500;
+    }
+
+    tr.locked {
+      opacity: 0.45;
+    }
+
+    input {
+      width: 50px;
+      border: 1px solid #e6b9c9;
+      border-radius: 8px;
+      padding: 4px;
+      text-align: center;
+      background: #fffafc;
+    }
+
+    .correlativas {
+      font-size: 12px;
+      color: #7a3f58;
+      text-align: left;
+    }
+
+    .nota-final {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🌸 Malla Curricular – Farmacia (UNLP)</h1>
+
+<!-- 1er AÑO -->
+<div class="year">
+  <h2>1er Año</h2>
+
+  <div class="cuatri">
+    <h3>1er cuatrimestre</h3>
+    <table>
+      <tr>
+        <th>Materia</th>
+        <th>1° Parcial</th>
+        <th>2° Parcial</th>
+        <th>Final</th>
+        <th>Correlativas</th>
+      </tr>
+      <tr>
+        <td class="materia">Álgebra, Cálculo Numérico y Geometría Analítica</td>
+        <td><input></td><td><input></td><td><input class="nota-final"></td>
+        <td class="correlativas">—</td>
+      </tr>
+      <tr>
+        <td class="materia">Análisis Matemático I</td>
+        <td><input></td><td><input></td><td><input class="nota-final"></td>
+        <td class="correlativas">—</td>
+      </tr>
+      <tr>
+        <td class="materia">Introducción a la Química</td>
+        <td><input></td><td><input></td><td><input class="nota-final"></td>
+        <td class="correlativas">—</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="cuatri">
+    <h3>2do cuatrimestre</h3>
+    <table>
+      <tr>
+        <th>Materia</th>
+        <th>1° Parcial</th>
+        <th>2° Parcial</th>
+        <th>Final</th>
+        <th>Correlativas</th>
+      </tr>
+      <tr class="locked">
+        <td class="materia">Física I</td>
+        <td><input></td><td><input></td><td><input class="nota-final"></td>
+        <td class="correlativas">Álgebra; Análisis Matemático I</td>
+      </tr>
+      <tr class="locked">
+        <td class="materia">Análisis Matemático II</td>
+        <td><input></td><td><input></td><td><input class="nota-final"></td>
+        <td class="correlativas">Álgebra; Análisis Matemático I</td>
+      </tr>
+      <tr class="locked">
+        <td class="materia">Química General</td>
+        <td><input></td><td><input></td><td><input class="nota-final"></td>
+        <td class="correlativas">Álgebra; Análisis Matemático I; Intro. a la Química</td>
+      </tr>
+      <tr>
+        <td class="materia">Ámbitos de Ejercicio Farmacéutico I</td>
+        <td><input></td><td><input></td><td><input class="nota-final"></td>
+        <td class="correlativas">—</td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+<!-- Continúa la estructura para los años siguientes siguiendo el mismo formato -->
+
+<script>
+  // Preparado para lógica futura de desbloqueo automático
+  // Ej: validar notas finales y quitar clase 'locked'
+</script>
+
+</body>
+</html>
